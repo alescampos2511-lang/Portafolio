@@ -1,0 +1,50 @@
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 30%;
+}
+
+body{
+    font-family: "Krub", sans-serif;
+    background-color: var(--bg-body);
+    background-image: var(--mesh-gradient);
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+a{
+    color: var(--text-light);
+}
+
+svg{
+    stroke: currentColor;
+    fill: none;
+    width: 20px;
+    height: 20px;
+}
+
+p {
+    text-align: justify;
+}
+
+img {
+    border-radius: 80px;
+}
+
+.main{
+    padding: 10% 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15rem;
+}
+
+.section{
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 80px 5%;
+    position: relative;
+}
+

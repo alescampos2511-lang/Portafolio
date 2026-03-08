@@ -1,0 +1,50 @@
+.main__inicio {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr; 
+    gap: 4rem;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.saludo {
+    font-size: 3rem;
+    font-weight: 800;
+}
+
+.nombre {
+    color:var(--text-second); 
+}
+
+.puesto-container {
+    background: var(--bg-transparent);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    display: inline-block;
+    margin: 1rem 0;
+    border-left: 4px solid #fff;
+}
+
+.inicio--contactos{
+    display: flex;
+    align-items: center;
+    margin: 5%;
+    gap: 5rem;
+}
+
+.sociales {
+    margin-top: 3rem;
+}
+
+.sociales__label {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    color: #888;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.sociales__icons {
+    display: flex;
+    gap: 1.5rem;
+}

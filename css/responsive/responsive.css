@@ -1,0 +1,20 @@
+@media (max-width: 768px) {
+    .main__inicio, .acerca__container {
+        grid-template-columns: 1fr; /* Una sola columna en móvil */
+        text-align: center;
+    }
+    
+    .acerca-text {
+        align-items: center;
+    }
+
+    .inicio--contactos {
+        justify-content: center;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .header__list span {
+        display: none; /* Oculta el texto del menú, deja solo iconos en móvil */
+    }
+}
